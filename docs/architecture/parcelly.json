@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Parcelly · Customer support on AWS",
+    "locale": "en",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1210,
+      600
+    ]
+  },
+  "components": [
+    {
+      "id": "browser",
+      "type": "frontend",
+      "label": "Shopper browser",
+      "sublabel": "Parcelly web chat",
+      "pos": [
+        26,
+        264
+      ],
+      "size": [
+        176,
+        74
+      ]
+    },
+    {
+      "id": "gateway",
+      "type": "cloud",
+      "label": "Amazon API Gateway",
+      "sublabel": "HTTP API · $default",
+      "pos": [
+        309,
+        264
+      ],
+      "size": [
+        195,
+        74
+      ]
+    },
+    {
+      "id": "lambda",
+      "type": "backend",
+      "label": "AWS Lambda",
+      "sublabel": "Python 3.12 · LangChain",
+      "pos": [
+        622,
+        264
+      ],
+      "size": [
+        204,
+        74
+      ]
+    },
+    {
+      "id": "table",
+      "type": "database",
+      "label": "Amazon DynamoDB",
+      "sublabel": "ParcellyDemo",
+      "pos": [
+        622,
+        477
+      ],
+      "size": [
+        204,
+        74
+      ]
+    },
+    {
+      "id": "logs",
+      "type": "cloud",
+      "label": "Amazon CloudWatch",
+      "sublabel": "Logs and metrics",
+      "pos": [
+        309,
+        477
+      ],
+      "size": [
+        195,
+        74
+      ]
+    },
+    {
+      "id": "role",
+      "type": "security",
+      "label": "IAM execution role",
+      "sublabel": "Table and log access",
+      "pos": [
+        309,
+        65
+      ],
+      "size": [
+        195,
+        74
+      ]
+    },
+    {
+      "id": "catalog",
+      "type": "external",
+      "label": "DummyJSON",
+      "sublabel": "Product catalog",
+      "pos": [
+        978,
+        65
+      ],
+      "size": [
+        198,
+        74
+      ]
+    },
+    {
+      "id": "gemini",
+      "type": "external",
+      "label": "Google Gemini",
+      "sublabel": "Tool selection and replies",
+      "pos": [
+        978,
+        264
+      ],
+      "size": [
+        198,
+        74
+      ],
+      "brand": "google-gemini"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "AWS · Mumbai (ap-south-1)",
+      "wraps": [
+        "gateway",
+        "lambda",
+        "table",
+        "logs",
+        "role"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "browser-gateway",
+      "from": "browser",
+      "to": "gateway",
+      "label": "HTTPS",
+      "fromSide": "right",
+      "toSide": "left",
+      "variant": "emphasis"
+    },
+    {
+      "id": "gateway-lambda",
+      "from": "gateway",
+      "to": "lambda",
+      "label": "Invoke",
+      "fromSide": "right",
+      "toSide": "left",
+      "variant": "emphasis"
+    },
+    {
+      "id": "lambda-gemini",
+      "from": "lambda",
+      "to": "gemini",
+      "label": "Model request",
+      "fromSide": "right",
+      "toSide": "left",
+      "variant": "emphasis"
+    },
+    {
+      "id": "lambda-table",
+      "from": "lambda",
+      "to": "table",
+      "label": "Query / PutItem",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "variant": "default",
+      "labelDy": 110
+    },
+    {
+      "id": "lambda-logs",
+      "from": "lambda",
+      "to": "logs",
+      "label": "Telemetry",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "variant": "dashed"
+    },
+    {
+      "id": "role-lambda",
+      "from": "role",
+      "to": "lambda",
+      "label": "Permissions",
+      "fromSide": "right",
+      "toSide": "top",
+      "variant": "security"
+    },
+    {
+      "id": "lambda-catalog",
+      "from": "lambda",
+      "to": "catalog",
+      "label": "Product search",
+      "fromSide": "top",
+      "toSide": "left",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Web requests",
+      "items": [
+        "Lambda serves the page at GET /.",
+        "A bearer token identifies the shopper."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Chat and tools",
+      "items": [
+        "Gemini selects a tool for POST /chat.",
+        "Lambda runs it and returns the answer."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Conversation history",
+      "items": [
+        "Lambda reads the last five exchanges.",
+        "It saves each reply and the tools used."
+      ]
+    }
+  ]
+}

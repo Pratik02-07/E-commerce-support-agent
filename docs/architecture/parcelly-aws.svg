@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Parcelly customer support on AWS</title>
+<desc id="desc">The shopper sends a question through Amazon API Gateway. A Python Lambda function verifies the shopper, runs LangChain tools against DynamoDB or DummyJSON, and returns a Gemini reply. IAM grants permissions and CloudWatch receives logs and metrics.</desc>
+<metadata>Service marks from AWS Architecture Icons, July 2026, https://aws.amazon.com/architecture/icons/</metadata>
+<defs>
+<linearGradient id="spark" x1=".1" y1=".9" x2=".9" y2=".1"><stop stop-color="#a353eb"/><stop offset=".55" stop-color="#486eee"/><stop offset="1" stop-color="#1ab1fe"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dce2ed"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(46 33) scale(1.28)"><path fill="#6445ed" d="M17 1a3 3 0 0 1 3 0l15 8.6v18L18 37 1 27.6v-18z"/><path fill="#a393ff" d="M1 9.6 18 19l17-9.4L18 0z"/><path fill="#4726b8" d="M18 19v18l17-9.4v-18z"/><path fill="white" d="m8 5.6 5-2.7 17 9.5-5 2.7v7l-4 2.2v-7z"/></g>
+<text x="105" y="69" font-size="35" font-weight="750" text-anchor="start" fill="#192641" letter-spacing="-1.4">Parcelly</text>
+<path d="M254 39v36" stroke="#d6dbe6" stroke-width="2"/>
+<text x="282" y="68" font-size="31" font-weight="600" text-anchor="start" fill="#192641" letter-spacing="-0.75">Customer support on AWS</text>
+<path d="M1034 56h43" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(1087 56) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<text x="1098" y="62" font-size="17" font-weight="500" text-anchor="start" fill="#506079" letter-spacing="0">Request or tool call</text>
+<path d="M1298 56h43" stroke="#687891" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path transform="translate(1351 56) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#687891"/>
+<text x="1363" y="62" font-size="17" font-weight="500" text-anchor="start" fill="#506079" letter-spacing="0">Permissions and logs</text>
+<rect x="337" y="114" width="932" height="666" rx="25" fill="#f6f8fc" stroke="#bbc9dc" stroke-width="1.6"/>
+<rect x="338" y="115" width="930" height="664" rx="24" fill="url(#dots)" stroke="none" stroke-width="1.5"/>
+<text x="374" y="158" font-size="22" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="0">AWS Cloud</text>
+<text x="1231" y="157" font-size="18" font-weight="600" text-anchor="end" fill="#506079" letter-spacing="0">Mumbai   /   ap-south-1</text>
+<path d="M374 178h858" stroke="#d7dfed" stroke-width="1.4"/>
+<rect x="32" y="363" width="225" height="186" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="358" width="225" height="186" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<g transform="translate(115 384)" fill="none" stroke="#6046df" stroke-width="3"><rect width="58" height="45" rx="6" fill="#f2efff"/><path d="M0 12h58M8 6h3m4 0h3m4 0h3M17 21h24v13H28l-6 5v-5h-5Z" stroke-linejoin="round"/></g>
+<text x="144" y="470" font-size="22" font-weight="700" text-anchor="middle" fill="#192641" letter-spacing="0">Shopper browser</text>
+<text x="144" y="498" font-size="18" font-weight="400" text-anchor="middle" fill="#506079" letter-spacing="0">Parcelly web chat</text>
+<text x="144" y="523" font-size="17" font-weight="400" text-anchor="middle" fill="#506079" letter-spacing="0">Bearer token</text>
+<rect x="394" y="363" width="278" height="186" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="394" y="358" width="278" height="186" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<g transform="translate(505 378) scale(0.7)">
+<g id="API-Gateway0">
+<g id="API-Gateway1">
+<rect id="API-Gateway2" width="80" height="80" fill="#8C4FFF"/>
+</g>
+<g id="API-Gateway3">
+<path id="API-Gateway4" fill-rule="evenodd" clip-rule="evenodd" d="M34.065 55.6324H37V53.6153H34.065V55.6324ZM39 55.6324H42V53.6153H39V55.6324ZM27 14.6295L14 21.0821V61.1934L27 65.5896V14.6295ZM29 27.3934V53.6153H32V55.6324H29V66.9915C29 67.3162 28.845 67.6208 28.584 67.8104C28.412 67.9355 28.207 68 28 68C27.894 68 27.786 67.9829 27.682 67.9476L12.682 62.8756C12.274 62.7375 12 62.3522 12 61.9196V20.4537C12 20.0705 12.217 19.7185 12.559 19.5491L27.559 12.1041C27.868 11.9498 28.235 11.9679 28.528 12.1525C28.821 12.3361 29 12.6598 29 13.0087V25.3764H32V27.3934H29ZM44 55.6324H47V53.6153H44V55.6324ZM44.065 27.3934H47V25.3764H44.065V27.3934ZM39.065 27.3934H42V25.3764H39.065V27.3934ZM34.065 27.3934H37V25.3764H34.065V27.3934ZM66 21.0821L53 14.6295V65.5896L66 61.1934V21.0821ZM68 61.9196C68 62.3522 67.726 62.7375 67.318 62.8756L52.318 67.9476C52.214 67.9829 52.106 68 52 68C51.793 68 51.588 67.9355 51.416 67.8104C51.155 67.6208 51 67.3162 51 66.9915V55.6324H49.065V53.6153H51V27.3934H49.065V25.3764H51V13.0087C51 12.6598 51.179 12.3361 51.472 12.1525C51.765 11.9679 52.131 11.9498 52.441 12.1041L67.441 19.5491C67.783 19.7185 68 20.0705 68 20.4537V61.9196ZM42.934 33.8067L41.066 33.0826L36.066 46.1935L37.934 46.9176L42.934 33.8067ZM49.707 40.2089C50.098 39.8145 50.098 39.1761 49.707 38.7828L45.707 34.7487L44.293 36.1747L47.586 39.4958L44.293 42.8169L45.707 44.243L49.707 40.2089ZM34.293 44.243L30.293 40.2089C29.902 39.8145 29.902 39.1761 30.293 38.7828L34.293 34.7487L35.707 36.1747L32.414 39.4958L35.707 42.8169L34.293 44.243Z" fill="white"/>
+</g>
+</g>
+</g>
+<text x="533" y="469" font-size="22" font-weight="700" text-anchor="middle" fill="#192641" letter-spacing="0">Amazon API Gateway</text>
+<text x="533" y="498" font-size="18" font-weight="500" text-anchor="middle" fill="#506079" letter-spacing="0">HTTP API</text>
+<text x="533" y="523" font-size="17" font-weight="400" text-anchor="middle" fill="#506079" letter-spacing="0">$default stage</text>
+<rect x="836" y="336" width="378" height="240" rx="18" fill="#e5defe" stroke="none" stroke-width="1.5"/>
+<rect x="836" y="331" width="378" height="240" rx="18" fill="#fff" stroke="#6345d7" stroke-width="2.6"/>
+<g transform="translate(861 355) scale(0.75)">
+    
+    <g id="Lambda0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Lambda1" fill="#ED7100">
+            <rect id="Lambda2" x="0" y="0" width="80" height="80"></rect>
+        </g>
+        <path d="M28.0075352,66 L15.5907274,66 L29.3235885,37.296 L35.5460249,50.106 L28.0075352,66 Z M30.2196674,34.553 C30.0512768,34.208 29.7004629,33.989 29.3175745,33.989 L29.3145676,33.989 C28.9286723,33.99 28.5778583,34.211 28.4124746,34.558 L13.097944,66.569 C12.9495999,66.879 12.9706487,67.243 13.1550766,67.534 C13.3374998,67.824 13.6582439,68 14.0020416,68 L28.6420072,68 C29.0299071,68 29.3817234,67.777 29.5481094,67.428 L37.563706,50.528 C37.693006,50.254 37.6920037,49.937 37.5586944,49.665 L30.2196674,34.553 Z M64.9953491,66 L52.6587274,66 L32.866809,24.57 C32.7014253,24.222 32.3486067,24 31.9617091,24 L23.8899822,24 L23.8990031,14 L39.7197081,14 L59.4204149,55.429 C59.5857986,55.777 59.9386172,56 60.3255148,56 L64.9953491,56 L64.9953491,66 Z M65.9976745,54 L60.9599868,54 L41.25928,12.571 C41.0938963,12.223 40.7410777,12 40.3531778,12 L22.89768,12 C22.3453987,12 21.8963569,12.447 21.8953545,12.999 L21.884329,24.999 C21.884329,25.265 21.9885708,25.519 22.1780103,25.707 C22.3654452,25.895 22.6200358,26 22.8866544,26 L31.3292417,26 L51.1221625,67.43 C51.2885485,67.778 51.6393624,68 52.02626,68 L65.9976745,68 C66.5519605,68 67,67.552 67,67 L67,55 C67,54.448 66.5519605,54 65.9976745,54 L65.9976745,54 Z" id="Lambda3" fill="#FFFFFF"></path>
+    </g>
+</g>
+<text x="939" y="381" font-size="26" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="-0.4">AWS Lambda</text>
+<text x="939" y="407" font-size="18" font-weight="500" text-anchor="start" fill="#6345d7" letter-spacing="0" font-family="Consolas,monospace">parcelly-support</text>
+<path d="M861 434h328" stroke="#e3def7" stroke-width="1.5"/>
+<circle cx="868" cy="464" r="4" fill="#6345d7"/>
+<text x="882" y="470" font-size="18" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0">Serve the page and check tokens</text>
+<circle cx="868" cy="498" r="4" fill="#6345d7"/>
+<text x="882" y="504" font-size="18" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0">Run the LangChain agent</text>
+<circle cx="868" cy="532" r="4" fill="#6345d7"/>
+<text x="882" y="538" font-size="18" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0">Read orders and save replies</text>
+<rect x="1350" y="363" width="218" height="186" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="1350" y="358" width="218" height="186" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<path d="M1459 377 Q1465 400 1488 406 Q1465 412 1459 435 Q1453 412 1430 406 Q1453 400 1459 377" fill="url(#spark)"/>
+<text x="1459" y="469" font-size="22" font-weight="700" text-anchor="middle" fill="#192641" letter-spacing="0">Google Gemini</text>
+<text x="1459" y="498" font-size="18" font-weight="400" text-anchor="middle" fill="#506079" letter-spacing="0">Selects tools and</text>
+<text x="1459" y="523" font-size="18" font-weight="400" text-anchor="middle" fill="#506079" letter-spacing="0">writes replies</text>
+<path d="M257 451H382" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(393 451) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<rect x="271.5" y="406" width="108" height="29" rx="7" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="325.5" y="427" font-size="17" font-weight="600" text-anchor="middle" fill="#6345d7" letter-spacing="0">HTTPS</text>
+<path d="M672 451H824" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(835 451) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<rect x="700.0" y="406" width="108" height="29" rx="7" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="427" font-size="17" font-weight="600" text-anchor="middle" fill="#6345d7" letter-spacing="0">Invoke</text>
+<path d="M1214 451H1338" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(1349 451) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<rect x="1228.0" y="406" width="108" height="29" rx="7" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="1282.0" y="427" font-size="17" font-weight="600" text-anchor="middle" fill="#6345d7" letter-spacing="0">Model API</text>
+<rect x="394" y="212" width="278" height="103" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="394" y="207" width="278" height="103" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<g transform="translate(414 231) scale(0.675)">
+    
+    <g id="Identity-and-Access-Management0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Identity-and-Access-Management1" fill="#DD344C">
+            <rect id="Identity-and-Access-Management2" x="0" y="0" width="80" height="80"></rect>
+        </g>
+        <path d="M14,59 L66,59 L66,21 L14,21 L14,59 Z M68,20 L68,60 C68,60.552 67.553,61 67,61 L13,61 C12.447,61 12,60.552 12,60 L12,20 C12,19.448 12.447,19 13,19 L67,19 C67.553,19 68,19.448 68,20 L68,20 Z M44,48 L59,48 L59,46 L44,46 L44,48 Z M57,42 L62,42 L62,40 L57,40 L57,42 Z M44,42 L52,42 L52,40 L44,40 L44,42 Z M29,46 C29,45.449 28.552,45 28,45 C27.448,45 27,45.449 27,46 C27,46.551 27.448,47 28,47 C28.552,47 29,46.551 29,46 L29,46 Z M31,46 C31,47.302 30.161,48.401 29,48.816 L29,51 L27,51 L27,48.815 C25.839,48.401 25,47.302 25,46 C25,44.346 26.346,43 28,43 C29.654,43 31,44.346 31,46 L31,46 Z M19,53.993 L36.994,54 L36.996,50 L33,50 L33,48 L36.996,48 L36.998,45 L33,45 L33,43 L36.999,43 L37,40.007 L19.006,40 L19,53.993 Z M22,38.001 L34,38.006 L34,31 C34.001,28.697 31.197,26.677 28,26.675 L27.996,26.675 C24.804,26.675 22.004,28.696 22.002,31 L22,38.001 Z M17,54.992 L17.006,39 C17.006,38.734 17.111,38.48 17.299,38.292 C17.486,38.105 17.741,38 18.006,38 L20,38.001 L20.002,31 C20.004,27.512 23.59,24.675 27.996,24.675 L28,24.675 C32.412,24.677 36.001,27.515 36,31 L36,38.007 L38,38.008 C38.553,38.008 39,38.456 39,39.008 L38.994,55 C38.994,55.266 38.889,55.52 38.701,55.708 C38.514,55.895 38.259,56 37.994,56 L18,55.992 C17.447,55.992 17,55.544 17,54.992 L17,54.992 Z M60,36 L62,36 L62,34 L60,34 L60,36 Z M44,36 L55,36 L55,34 L44,34 L44,36 Z" id="Identity-and-Access-Management3" fill="#FFFFFF"></path>
+    </g>
+</g>
+<text x="482" y="250" font-size="21" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="0">AWS IAM</text>
+<text x="482" y="277" font-size="17" font-weight="400" text-anchor="start" fill="#506079" letter-spacing="0">Execution role</text>
+<path d="M672 258H925Q940 258 940 273V318" stroke="#687891" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path transform="translate(940 330) rotate(90)" d="M0 0 -13 -7 -13 7 Z" fill="#687891"/>
+<text x="804" y="241" font-size="17" font-weight="600" text-anchor="middle" fill="#506079" letter-spacing="0">Table and log access</text>
+<rect x="1350" y="212" width="218" height="103" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="1350" y="207" width="218" height="103" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<path d="M1381 238h-5q-5 0-5 5v10l-5 5 5 5v10q0 5 5 5h5m8-40h5q5 0 5 5v10l5 5-5 5v10q0 5-5 5h-5" stroke="#6046df" fill="none" stroke-width="3"/>
+<text x="1416" y="252" font-size="20" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="0">DummyJSON</text>
+<text x="1416" y="278" font-size="16" font-weight="400" text-anchor="start" fill="#506079" letter-spacing="0">Product catalog</text>
+<path d="M1114 331V273Q1114 258 1129 258H1337" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(1349 258) rotate(0)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<text x="1192" y="241" font-size="17" font-weight="600" text-anchor="middle" fill="#6345d7" letter-spacing="0">Product search</text>
+<rect x="394" y="640" width="278" height="112" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="394" y="635" width="278" height="112" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<g transform="translate(410 664) scale(0.675)">
+    
+    <g id="CloudWatch0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="CloudWatch1" fill="#E7157B">
+            <rect id="CloudWatch2" x="0" y="0" width="80" height="80"></rect>
+        </g>
+        <path d="M55.0592315,46.7773707 C55.0592315,42.8680281 51.8575588,39.6876305 47.9220646,39.6876305 C43.9865705,39.6876305 40.785903,42.8680281 40.785903,46.7773707 C40.785903,50.6867133 43.9865705,53.8671108 47.9220646,53.8671108 C51.8575588,53.8671108 55.0592315,50.6867133 55.0592315,46.7773707 M57.0697011,46.7773707 C57.0697011,51.7881194 52.9663327,55.8642207 47.9220646,55.8642207 C42.8788018,55.8642207 38.7754334,51.7881194 38.7754334,46.7773707 C38.7754334,41.7666219 42.8788018,37.6905206 47.9220646,37.6905206 C52.9663327,37.6905206 57.0697011,41.7666219 57.0697011,46.7773707 M65.5096522,60.4735504 L58.5011554,54.2026253 C57.9352082,54.9944794 57.2808004,55.7174332 56.5540156,56.3634982 L63.5524601,62.6334248 C64.1495696,63.1686502 65.0784065,63.1187225 65.6182176,62.5255808 C66.155013,61.9324392 66.1067617,61.010773 65.5096522,60.4735504 M47.9220646,57.6616197 C53.9645309,57.6616197 58.8801289,52.7786859 58.8801289,46.7773707 C58.8801289,40.7750569 53.9645309,35.8931217 47.9220646,35.8931217 C41.8806036,35.8931217 36.9650056,40.7750569 36.9650056,46.7773707 C36.9650056,52.7786859 41.8806036,57.6616197 47.9220646,57.6616197 M67.1119965,63.8626459 C66.4264264,64.6165549 65.47849,65 64.5285431,65 C63.7002296,65 62.8699057,64.708422 62.207456,64.1172774 L54.9305615,57.5987107 C52.9070239,58.8968321 50.505518,59.6587296 47.9220646,59.6587296 C40.7718297,59.6587296 34.9545361,53.8800921 34.9545361,46.7773707 C34.9545361,39.6746493 40.7718297,33.8960118 47.9220646,33.8960118 C55.0733048,33.8960118 60.8905985,39.6746493 60.8905985,46.7773707 C60.8905985,48.8154213 60.3990387,50.7366411 59.5465996,52.4511599 L66.8556616,58.9906963 C68.2750531,60.265851 68.3896499,62.4496907 67.1119965,63.8626459 M21.2803274,29.392529 C21.2803274,29.9117776 21.3124949,30.429029 21.3738143,30.9293051 C21.4089975,31.2138932 21.3205368,31.4984814 21.1295422,31.7131707 C20.9777518,31.8839236 20.7736891,31.9967603 20.550527,32.0347054 C18.0786547,32.6687878 14.0104695,34.5880104 14.0104695,40.3456782 C14.0104695,44.6933865 16.4240382,47.0929141 18.4495863,48.3411077 C19.1411878,48.7744806 19.9594489,49.0051468 20.8229456,49.0141338 L32.9450717,49.0251179 L32.9430613,51.0222278 L20.811888,51.0112437 C19.5664021,50.9982625 18.384246,50.6607509 17.3840374,50.0346569 C15.3765836,48.7974474 12,45.8896553 12,40.3456782 C12,33.66235 16.5999543,31.191925 19.3000149,30.319188 C19.2799102,30.0116331 19.2698579,29.702081 19.2698579,29.392529 C19.2698579,23.9324305 22.9982737,18.2696254 27.9420183,16.2215892 C33.7241287,13.8150717 39.8500294,15.0083449 44.3263399,19.4109737 C45.7135638,20.7749998 46.8545053,22.4316024 47.7300648,24.3478294 C48.9061895,23.3802296 50.355738,22.8460027 51.8836949,22.8460027 C54.8863312,22.8460027 58.2659305,25.1097268 58.8680661,30.0605622 C61.6797078,30.7046302 67.6206453,32.9553731 67.6206453,40.422567 C67.6206453,43.4042521 66.6797455,45.8666886 64.8230769,47.7419748 L63.3896121,46.3410022 C64.8632863,44.8531553 65.6101757,42.8620367 65.6101757,40.422567 C65.6101757,33.891019 60.1055101,32.2663701 57.737177,31.8719409 C57.4677741,31.827006 57.2295334,31.6752256 57.0757325,31.4515493 C56.9259525,31.2358614 56.8686541,30.9712444 56.9138897,30.7146157 C56.5851779,26.6604826 54.1605516,24.8431126 51.8836949,24.8431126 C50.4472144,24.8431126 49.1001998,25.5381069 48.1874466,26.7503526 C47.9652897,27.0439277 47.6044105,27.193711 47.2344841,27.139789 C46.8695838,27.085867 46.5629872,26.8362283 46.4373329,26.4917268 C45.6140456,24.2260057 44.4278686,22.3207628 42.9119745,20.8309188 C39.0327735,17.0154404 33.7281496,15.9809374 28.7170543,18.0649216 C24.5463352,19.7924217 21.2803274,24.7672224 21.2803274,29.392529" id="CloudWatch3" fill="#FFFFFF"></path>
+    </g>
+</g>
+<text x="477" y="684" font-size="22" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="0">CloudWatch</text>
+<text x="477" y="712" font-size="17" font-weight="400" text-anchor="start" fill="#506079" letter-spacing="0">Logs and metrics</text>
+<path d="M902 571V676Q902 691 887 691H685" stroke="#687891" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path transform="translate(673 691) rotate(180)" d="M0 0 -13 -7 -13 7 Z" fill="#687891"/>
+<text x="783" y="674" font-size="17" font-weight="600" text-anchor="middle" fill="#506079" letter-spacing="0">Send logs</text>
+<rect x="974" y="640" width="240" height="112" rx="18" fill="#e5e9f2" stroke="none" stroke-width="1.5"/>
+<rect x="974" y="635" width="240" height="112" rx="18" fill="#fff" stroke="#cfd8e6" stroke-width="1.6"/>
+<g transform="translate(989 662) scale(0.65)">
+    
+    <g id="DynamoDB0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DynamoDB1" fill="#C925D1">
+            <rect id="DynamoDB2" x="0" y="0" width="80" height="80"></rect>
+        </g>
+        <path d="M52.0859525,54.8502506 C48.7479569,57.5490338 41.7449661,58.9752927 35.0439749,58.9752927 C28.3419838,58.9752927 21.336993,57.548042 17.9999974,54.8492588 L17.9999974,60.284515 L18.0009974,60.284515 C18.0009974,62.9952002 24.9999974,66.0163299 35.0439749,66.0163299 C45.0799617,66.0163299 52.0749525,62.9991676 52.0859525,60.290466 L52.0859525,54.8502506 Z M52.0869525,44.522272 L54.0869499,44.5113618 L54.0869499,44.522272 C54.0869499,45.7303271 53.4819507,46.8580436 52.3039522,47.8905439 C53.7319503,49.147199 54.0869499,50.3800499 54.0869499,51.257824 C54.0869499,51.263775 54.0859499,51.2687342 54.0859499,51.2746852 L54.0859499,60.284515 L54.0869499,60.284515 C54.0869499,65.2952658 44.2749628,68 35.0439749,68 C25.8349871,68 16.0499999,65.3071678 16.003,60.3192292 C16.003,60.31427 16,60.3093109 16,60.3043517 L16,51.2548485 C16,51.2528648 16.002,51.2498893 16.002,51.2469138 C16.005,50.3691398 16.3609995,49.1412479 17.7869976,47.8875684 C16.3699995,46.6358725 16.01,45.4149236 16.001,44.5440924 L16.002,44.5440924 C16.002,44.540125 16,44.5371495 16,44.5331822 L16,35.483679 C16,35.4807035 16.002,35.477728 16.002,35.4747525 C16.005,34.5969784 16.3619995,33.3690866 17.7879976,32.1173908 C16.3699995,30.8647031 16.01,29.6427623 16.001,28.7729229 L16.002,28.7729229 C16.002,28.7689556 16,28.7649882 16,28.7610209 L16,19.7125095 C16,19.709534 16.002,19.7065585 16.002,19.703583 C16.019,14.6997751 25.8199871,12 35.0439749,12 C40.2549681,12 45.2609615,12.8281823 48.7779569,14.2722941 L48.0129579,16.1052054 C44.7299622,14.7573015 40.0029684,13.9836701 35.0439749,13.9836701 C24.9999882,13.9836701 18.0009974,17.0047998 18.0009974,19.7174687 C18.0009974,22.4291458 24.9999882,25.4502754 35.0439749,25.4502754 C35.3149746,25.4532509 35.5799742,25.4502754 35.8479739,25.4403571 L35.9319738,27.4220435 C35.6359742,27.4339456 35.3399745,27.4339456 35.0439749,27.4339456 C28.3419838,27.4339456 21.336993,26.0066949 18,23.3079117 L18,28.7401923 L18.0009974,28.7401923 L18.0009974,28.7630046 C18.0109974,29.8034395 19.0779959,30.7119605 19.9719948,31.2892085 C22.6619912,33.0040913 27.4819849,34.1754485 32.8569778,34.4184481 L32.7659779,36.4001346 C27.3209851,36.1531677 22.5529914,35.0234675 19.4839954,33.2917235 C18.7279964,33.8570695 18.0009974,34.6217743 18.0009974,35.4886382 C18.0009974,38.2003153 24.9999882,41.2214449 35.0439749,41.2214449 C36.0289736,41.2214449 37.0069723,41.1887143 37.9519711,41.1232532 L38.0909709,43.1019642 C37.1009722,43.1704008 36.0749736,43.205115 35.0439749,43.205115 C28.3419838,43.205115 21.336993,41.7778644 18,39.0790811 L18,44.5113618 L18.0009974,44.5113618 C18.0109974,45.574609 19.0779959,46.4821381 19.9719948,47.060378 C23.0479907,49.0232196 28.8239831,50.2451604 35.0439749,50.2451604 L35.4839744,50.2451604 L35.4839744,52.2288305 L35.0439749,52.2288305 C28.7249832,52.2288305 22.9819908,51.0554896 19.4699954,49.0728113 C18.7179964,49.6371655 18.0009974,50.397903 18.0009974,51.257824 C18.0009974,53.9695011 24.9999882,56.9916225 35.0439749,56.9916225 C45.0799617,56.9916225 52.0749525,53.9744602 52.0859525,51.2647668 L52.0859525,51.2548485 L52.0859525,51.2538566 C52.0839525,50.391952 51.3639534,49.6312145 50.6099544,49.0668603 C50.1219551,49.3435823 49.5989558,49.6103859 49.0039566,49.8553692 L48.2379576,48.022458 C48.9639566,47.7239156 49.5939558,47.4015692 50.1109551,47.0623616 C51.0129539,46.4742034 52.0869525,45.5547723 52.0869525,44.522272 L52.0869525,44.522272 Z M60.6529412,30.0166841 L55.0489486,30.0166841 C54.717949,30.0166841 54.4069494,29.8540231 54.2219497,29.5822603 C54.0349499,29.3104975 53.99695,28.9643471 54.1189498,28.6598537 L57.5279453,20.1380068 L44.6189702,20.1380068 L38.6189702,32.0400276 L45.0009618,32.0400276 C45.3199614,32.0400276 45.619961,32.1917784 45.8089608,32.44668 C45.9959605,32.7025735 46.0509604,33.0308709 45.9539606,33.3333806 L40.2579681,51.089212 L60.6529412,30.0166841 Z M63.7219372,29.7121907 L38.7229701,55.539576 C38.5279703,55.7399267 38.2659707,55.8440694 38.000971,55.8440694 C37.8249713,55.8440694 37.6479715,55.7994368 37.4899717,55.7052124 C37.0899722,55.4691557 36.9069725,54.992083 37.0479723,54.5517083 L43.6339636,34.0236978 L37.0009724,34.0236978 C36.6539728,34.0236978 36.3329732,33.8461593 36.1499735,33.5535679 C35.9679737,33.2609766 35.9509737,32.8959813 36.1069735,32.5885124 L43.1069643,18.7028214 C43.2759641,18.3665893 43.6219636,18.1543366 44.0009631,18.1543366 L59.0009434,18.1543366 C59.331943,18.1543366 59.6429425,18.3179894 59.8279423,18.5887604 C60.0149421,18.861515 60.052942,19.2066736 59.9309422,19.5121588 L56.5219467,28.0330139 L62.9999381,28.0330139 C63.3999376,28.0330139 63.7629371,28.2710544 63.9199369,28.6360497 C64.0769367,29.0020368 63.9989368,29.4255504 63.7219372,29.7121907 L63.7219372,29.7121907 Z M19.4549955,60.6743062 C20.8719936,61.4727334 22.6559912,62.1442057 24.7569885,62.6678947 L25.2449878,60.7437346 C23.3459903,60.2706293 21.6859925,59.6497405 20.4429942,58.949505 L19.4549955,60.6743062 Z M24.7569885,46.7985335 L25.2449878,44.8753653 C23.3459903,44.4012681 21.6859925,43.7803794 20.4429942,43.0801438 L19.4549955,44.804945 C20.8719936,45.6033722 22.6549912,46.2748446 24.7569885,46.7985335 L24.7569885,46.7985335 Z M19.4549955,28.9355839 L20.4429942,27.2107827 C21.6839925,27.9110182 23.3449903,28.5309151 25.2449878,29.0060041 L24.7569885,30.9291723 C22.6529912,30.4044916 20.8699936,29.7330193 19.4549955,28.9355839 L19.4549955,28.9355839 Z" id="DynamoDB3" fill="#FFFFFF"></path>
+    </g>
+</g>
+<text x="1052" y="684" font-size="21" font-weight="700" text-anchor="start" fill="#192641" letter-spacing="0">DynamoDB</text>
+<text x="1052" y="710" font-size="17" font-weight="500" text-anchor="start" fill="#506079" letter-spacing="0">ParcellyDemo</text>
+<path d="M1091 571V622" stroke="#6345d7" fill="none" stroke-width="3.3" stroke-linejoin="round"/>
+<path transform="translate(1091 634) rotate(90)" d="M0 0 -13 -7 -13 7 Z" fill="#6345d7"/>
+<text x="1105" y="610" font-size="16" font-weight="600" text-anchor="start" fill="#6345d7" letter-spacing="0">Query / PutItem</text>
+<path d="M38 811H1562" stroke="#e0e4ee" stroke-width="1.5"/>
+<text x="46" y="861" font-size="16" font-weight="700" text-anchor="start" fill="#506079" letter-spacing="1.6">HTTP ROUTES</text>
+<rect x="251" y="835" width="62" height="35" rx="8" fill="#e0f5ee" stroke="none" stroke-width="1.5"/>
+<text x="282.0" y="859" font-size="16" font-weight="700" text-anchor="middle" fill="#0c725d" letter-spacing="0">GET</text>
+<text x="325" y="860" font-size="21" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0" font-family="Consolas,monospace">/</text>
+<rect x="428" y="835" width="62" height="35" rx="8" fill="#e0f5ee" stroke="none" stroke-width="1.5"/>
+<text x="459.0" y="859" font-size="16" font-weight="700" text-anchor="middle" fill="#0c725d" letter-spacing="0">GET</text>
+<text x="502" y="860" font-size="21" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0" font-family="Consolas,monospace">/health</text>
+<rect x="688" y="835" width="62" height="35" rx="8" fill="#e0f5ee" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="859" font-size="16" font-weight="700" text-anchor="middle" fill="#0c725d" letter-spacing="0">GET</text>
+<text x="762" y="860" font-size="21" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0" font-family="Consolas,monospace">/account</text>
+<rect x="968" y="835" width="73" height="35" rx="8" fill="#eeeaff" stroke="none" stroke-width="1.5"/>
+<text x="1004.5" y="859" font-size="16" font-weight="700" text-anchor="middle" fill="#6345d7" letter-spacing="0">POST</text>
+<text x="1053" y="860" font-size="21" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0" font-family="Consolas,monospace">/chat</text>
+<rect x="1215" y="835" width="62" height="35" rx="8" fill="#e0f5ee" stroke="none" stroke-width="1.5"/>
+<text x="1246.0" y="859" font-size="16" font-weight="700" text-anchor="middle" fill="#0c725d" letter-spacing="0">GET</text>
+<text x="1289" y="860" font-size="21" font-weight="500" text-anchor="start" fill="#192641" letter-spacing="0" font-family="Consolas,monospace">/history</text>
+</g></svg>
